@@ -337,12 +337,14 @@ export function calculateEmployeePayroll({
  */
 export function getDefaultComponents(countryCode) {
   if (countryCode === 'IN') {
+    // Matches ARTS TO HEARTS PROJECT India Payroll workbook formulas:
+    // Basic 65% + HRA 15% + DA 8% + Medical Allowance 7% + Other Allowance 5% = 100%
     return [
-      { code: 'BASIC', label: 'Basic', percent: 50, taxable: true, include_in_gross: true },
-      { code: 'HRA', label: 'HRA', percent: 20, taxable: true, include_in_gross: true },
-      { code: 'DA', label: 'DA', percent: 10, taxable: true, include_in_gross: true },
-      { code: 'MED', label: 'Medical Allowance', percent: 10, taxable: true, include_in_gross: true },
-      { code: 'OTHER', label: 'Other Allowance', percent: 10, taxable: true, include_in_gross: true },
+      { code: 'BASIC', label: 'Basic', percent: 65, taxable: true, include_in_gross: true },
+      { code: 'HRA', label: 'HRA', percent: 15, taxable: true, include_in_gross: true },
+      { code: 'DA', label: 'DA', percent: 8, taxable: true, include_in_gross: true },
+      { code: 'MED', label: 'Medical Allowance', percent: 7, taxable: true, include_in_gross: true },
+      { code: 'OTHER', label: 'Other Allowance', percent: 5, taxable: true, include_in_gross: true },
     ];
   }
   if (countryCode === 'PK') {

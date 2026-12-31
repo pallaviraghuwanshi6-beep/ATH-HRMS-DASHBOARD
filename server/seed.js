@@ -183,12 +183,12 @@ export function seedDatabase({ reset = false } = {}) {
   `);
   const effInit = `${curYear}-01-01`;
 
-  const inDefaultComps = getDefaultComponents('IN'); // Basic 50, HRA 20, DA 10, Medical 10, Other 10 = 100%
+  const inDefaultComps = getDefaultComponents('IN'); // Basic 65, HRA 15, DA 8, Medical 7, Other 5 = 100%
   const inStructId = Number(insertStruct.run(
     'IN',
     'India Standard Salary Structure',
     'Standard',
-    'Percentage-based corporate breakup: Basic (50%), HRA (20%), DA (10%), Medical Allowance (10%), Other Allowance (10%).',
+    'Percentage-based corporate breakup: Basic (65%), HRA (15%), DA (8%), Medical Allowance (7%), Other Allowance (5%).',
     1, effInit, JSON.stringify(inDefaultComps), nowIso, nowIso
   ).lastInsertRowid);
   insertStructRev.run(inStructId, 'IN', 'India Standard Salary Structure', 'Standard', JSON.stringify(inDefaultComps), effInit, nowIso);
