@@ -31,12 +31,13 @@ router.get('/demo-accounts', (_req, res) => {
   `).all();
 
   const passwordHints = {
+    'admin@artstoheartsproject.com': 'Admin@123',
+    'hr.india@artstoheartsproject.com': 'India@123',
+    'hr.pakistan@artstoheartsproject.com': 'Pakistan@123',
+    'manager@artstoheartsproject.com': 'Manager@123',
+    'muskan@artstoheartsproject.com': 'Employee@123',
+    'ayesha@artstoheartsproject.com': 'Employee@123',
     'admin@nexorahrms.com': 'Admin@123',
-    'hr.india@nexorahrms.com': 'India@123',
-    'hr.pakistan@nexorahrms.com': 'Pakistan@123',
-    'manager@nexorahrms.com': 'Manager@123',
-    'arjun.mehta@nexorahrms.com': 'Employee@123',
-    'ayesha.khan@nexorahrms.com': 'Employee@123',
   };
 
   res.json({

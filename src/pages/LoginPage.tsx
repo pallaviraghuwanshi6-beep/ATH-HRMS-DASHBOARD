@@ -17,7 +17,7 @@ interface DemoAccount {
 }
 
 export const LoginPage: React.FC<{ onSuccess: () => void }> = ({ onSuccess }) => {
-  const [email, setEmail] = useState('admin@nexorahrms.com');
+  const [email, setEmail] = useState('admin@artstoheartsproject.com');
   const [password, setPassword] = useState('Admin@123');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
@@ -140,7 +140,7 @@ export const LoginPage: React.FC<{ onSuccess: () => void }> = ({ onSuccess }) =>
                   value={email}
                   onChange={e => setEmail(e.target.value)}
                   className="w-full px-3 py-2 text-[13px] border border-slate-300 rounded-md focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600"
-                  placeholder="name@nexorahrms.com"
+                  placeholder="name@artstoheartsproject.com"
                 />
               </div>
               <div>
