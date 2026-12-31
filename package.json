@@ -1,9 +1,12 @@
 {
-  "name": "nexora-hrms",
+  "name": "ath-hrms-dashboard",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Enterprise Multi-Country HRMS, Attendance, Payroll & Leave Management Dashboard (India INR & Pakistan PKR)",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "description": "ARTS TO HEARTS PROJECT (OPC) PRIVATE LIMITED — Enterprise Multi-Country HRMS, Attendance, Payroll & Leave Management Dashboard (India INR & Pakistan PKR)",
   "scripts": {
     "dev": "concurrently -k \"node --watch server/index.js\" \"vite\"",
     "dev:server": "node --watch server/index.js",
