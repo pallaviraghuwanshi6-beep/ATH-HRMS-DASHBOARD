@@ -240,7 +240,7 @@ export function seedDatabase({ reset = false } = {}) {
   }
 
   // 8. Initial Admin Account (no dummy employees)
-  const adminEmail = process.env.ADMIN_EMAIL || 'admin@artstoheartsproject.com';
+  const adminEmail = process.env.ADMIN_EMAIL || 'hr@artstoheartsproject.com';
   const adminPassword = process.env.ADMIN_PASSWORD || 'Admin@123';
   db.prepare(`
     INSERT INTO users (email, password_hash, full_name, role, country_scope, employee_id, is_active, created_at)

@@ -17,7 +17,7 @@ interface DemoAccount {
 }
 
 export const LoginPage: React.FC<{ onSuccess: () => void }> = ({ onSuccess }) => {
-  const [email, setEmail] = useState('admin@artstoheartsproject.com');
+  const [email, setEmail] = useState('hr@artstoheartsproject.com');
   const [password, setPassword] = useState('Admin@123');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
