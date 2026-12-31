@@ -1,0 +1,12 @@
+node_modules
+dist
+data
+.git
+.gitignore
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.env
+*.env.*
+*.log
+*.code-workspace

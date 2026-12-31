@@ -24,6 +24,7 @@ const __dirname = path.dirname(__filename);
 seedDatabase({ reset: false });
 
 const app = express();
+app.set('trust proxy', 1);
 app.use(cors({ origin: true, credentials: true }));
 app.use(express.json({ limit: '5mb' }));
 
@@ -69,6 +70,6 @@ app.use((err, _req, res, _next) => {
 });
 
 const PORT = Number(process.env.PORT) || 3001;
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`ARTS TO HEARTS PROJECT (OPC) PRIVATE LIMITED — HRMS running at http://localhost:${PORT}`);
 });

@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: ath-hrms-dashboard
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3001
+      - key: HRMS_DB_PATH
+        value: /app/data/ath_hrms.sqlite
